@@ -1,4 +1,13 @@
+@font-face {
+	font-family: 'Geist Serif';
+	src: url('../assets/fonts/GeistSerif-Regular.woff2') format('woff2');
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
 html {
+	font-family: 'Geist Serif', Georgia, serif;
 	scrollbar-gutter: stable;
 	color-scheme: light;
 	background: #fff;
@@ -10,6 +19,20 @@ body {
 	font-size: 20px;
 	background: #fff;
 	color: #000;
+}
+
+body,
+h1,
+h2,
+h3 {
+	font-weight: 400;
+	letter-spacing: -0.03em;
+}
+
+h1 {
+	margin-block: 1.25rem 1rem;
+	font-size: clamp(1.75rem, 5vw, 2.5rem);
+	line-height: 1;
 }
 
 a {
